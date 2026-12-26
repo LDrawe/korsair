@@ -1,0 +1,129 @@
+#!/usr/bin/env bash
+# Korsair Icon Theme — Minimalist Plasma 6 installer & hardware/distro configurator
+# No light/dark prompts needed: all symbolic icons adapt automatically via FollowsColorScheme=true.
+
+set -euo pipefail
+
+THEME_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+TARGET_LINK="${HOME}/.local/share/icons/Korsair"
+DOLPHIN_STYLE=""
+
+for arg in "$@"; do
+    case "${arg}" in
+        --dolphin=finder) DOLPHIN_STYLE="finder" ;;
+        --dolphin=folder) DOLPHIN_STYLE="folder" ;;
+        -h|--help)
+            echo "Usage: ./install [--dolphin=finder|folder]"
+            exit 0
+            ;;
+    esac
+done
+
+echo "==> Configuring Korsair in ${THEME_DIR}"
+
+# 1. Dynamic CPU icon (Intel / AMD)
+if [[ -r /proc/cpuinfo ]] && grep -q "AuthenticAMD" /proc/cpuinfo; then
+    if [[ -f "${THEME_DIR}/apps/scalable/cpu-amd.svg" ]]; then
+        ln -sf "cpu-amd.svg" "${THEME_DIR}/apps/scalable/cpuinfo.svg"
+        echo "  [CPU] Detected AMD -> apps/scalable/cpuinfo.svg -> cpu-amd.svg"
+    fi
+else
+    if [[ -f "${THEME_DIR}/apps/scalable/cpu-intel.svg" ]]; then
+        ln -sf "cpu-intel.svg" "${THEME_DIR}/apps/scalable/cpuinfo.svg"
+        echo "  [CPU] Detected Intel/other -> apps/scalable/cpuinfo.svg -> cpu-intel.svg"
+    fi
+fi
+
+# 2. Dolphin / File Manager icon style
+if [[ -z "${DOLPHIN_STYLE}" ]] && [[ -t 0 ]]; then
+    echo ""
+    echo "  Select Dolphin / File Manager icon style:"
+    echo "    1) macOS Finder-style (default)"
+    echo "    2) Korsair Folder with Dolphin emblem"
+    read -r -p "  Choice [1/2]: " choice
+    case "${choice}" in
+        2) DOLPHIN_STYLE="folder" ;;
+        *) DOLPHIN_STYLE="finder" ;;
+    esac
+fi
+
+if [[ "${DOLPHIN_STYLE}" == "folder" ]] && [[ -f "${THEME_DIR}/apps/scalable/dolphin-folder.svg" ]]; then
+    ln -sf "dolphin-folder.svg" "${THEME_DIR}/apps/scalable/dolphin.svg"
+    echo "  [Dolphin] Selected Korsair Folder -> apps/scalable/dolphin.svg -> dolphin-folder.svg"
+elif [[ -f "${THEME_DIR}/apps/scalable/dolphin-finder.svg" ]]; then
+    ln -sf "dolphin-finder.svg" "${THEME_DIR}/apps/scalable/dolphin.svg"
+    echo "  [Dolphin] Selected Classic Finder -> apps/scalable/dolphin.svg -> dolphin-finder.svg"
+fi
+
+# 3. Distributor logo detection (/etc/os-release)
+DISTRO_ID=""
+DISTRO_LIKE=""
+if [[ -r /etc/os-release ]]; then
+    # shellcheck disable=SC1091
+    source /etc/os-release
+    DISTRO_ID="${ID:-}"
+    DISTRO_LIKE="${ID_LIKE:-}"
+fi
+
+PLACES_DIR="${THEME_DIR}/places/scalable"
+pick_distro_logo() {
+    local candidates=("$1")
+    for like in $2; do
+        candidates+=("$like")
+    done
+
+    for d in "${candidates[@]}"; do
+        case "${d,,}" in
+            cachyos)     [[ -f "${PLACES_DIR}/distributor-logo-cachyos.svg" ]] && echo "distributor-logo-cachyos.svg" && return 0
+                         [[ -f "${PLACES_DIR}/distributor-logo-archlinux.svg" ]] && echo "distributor-logo-archlinux.svg" && return 0 ;;
+            arch|archlinux) echo "distributor-logo-archlinux.svg" && return 0 ;;
+            endeavouros) echo "distributor-logo-endeavouros.svg" && return 0 ;;
+            manjaro)     echo "distributor-logo-manjaro.svg" && return 0 ;;
+            debian)      echo "distributor-logo-debian.svg" && return 0 ;;
+            ubuntu)      echo "distributor-logo-ubuntu.svg" && return 0 ;;
+            kubuntu)     echo "distributor-logo-kubuntu.svg" && return 0 ;;
+            fedora)      echo "distributor-logo-fedora.svg" && return 0 ;;
+            opensuse*)   echo "distributor-logo-opensuse.svg" && return 0 ;;
+            gentoo)      echo "distributor-logo-gentoo.svg" && return 0 ;;
+            nixos)       echo "distributor-logo-nixos.svg" && return 0 ;;
+            linuxmint)   echo "distributor-logo-linuxmint.svg" && return 0 ;;
+            neon)        echo "distributor-logo-neon.svg" && return 0 ;;
+            pop)         echo "distributor-logo-pop-os.svg" && return 0 ;;
+            solus)       echo "distributor-logo-solus.svg" && return 0 ;;
+            void)        echo "distributor-logo-void.svg" && return 0 ;;
+        esac
+    done
+    echo "distributor-logo-kde.svg"
+}
+
+LOGO_FILE="$(pick_distro_logo "${DISTRO_ID}" "${DISTRO_LIKE}")"
+if [[ -f "${PLACES_DIR}/${LOGO_FILE}" ]]; then
+    ln -sf "${LOGO_FILE}" "${PLACES_DIR}/distributor-logo.svg"
+    ln -sf "distributor-logo.svg" "${PLACES_DIR}/start-here.svg"
+    echo "  [Distro] ${DISTRO_ID:-unknown} -> places/scalable/distributor-logo.svg -> ${LOGO_FILE}"
+fi
+
+# 4. Install/update user icon theme symlink
+mkdir -p "${HOME}/.local/share/icons"
+if [[ "${THEME_DIR}" != "${TARGET_LINK}" ]]; then
+    ln -sfn "${THEME_DIR}" "${TARGET_LINK}"
+    echo "  [Install] Linked ${TARGET_LINK} -> ${THEME_DIR}"
+fi
+
+# 5. Clear KDE Plasma 6 icon cache & update GTK cache if available
+if [[ -f "${HOME}/.cache/icon-cache.kcache" ]]; then
+    rm -f "${HOME}/.cache/icon-cache.kcache"
+    echo "  [Cache] Removed ~/.cache/icon-cache.kcache"
+fi
+
+if command -v kbuildsycoca6 >/dev/null 2>&1; then
+    kbuildsycoca6 --noincremental >/dev/null 2>&1 || true
+    echo "  [Cache] Rebuilt KDE Plasma 6 sycoca (kbuildsycoca6)"
+fi
+
+if command -v gtk-update-icon-cache >/dev/null 2>&1; then
+    gtk-update-icon-cache -f -t "${THEME_DIR}" >/dev/null 2>&1 || true
+    echo "  [Cache] Updated icon-theme.cache (gtk-update-icon-cache)"
+fi
+
+echo "==> Done! Select 'Korsair' in KDE System Settings -> Appearance -> Icons."

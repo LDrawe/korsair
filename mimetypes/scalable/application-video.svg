@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="vmBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="vmTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="psh" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="1.2" dy="2" stdDeviation="1.4" flood-color="#000" flood-opacity="0.30"/>
+    </filter>
+  </defs>
+  <rect x="5" y="9" width="54" height="46" rx="7" fill="url(#vmBody)"/>
+  <path d="M 5 16 C 5 12.1 8.1 9 12 9 L 52 9 C 55.9 9 59 12.1 59 16 L 59 22 L 5 22 Z" fill="url(#vmTop)"/>
+  <g fill="#f8fafc">
+    <polygon points="15,9 23,9 28,15.5 23,22 15,22 20,15.5"/>
+    <polygon points="36,9 44,9 49,15.5 44,22 36,22 41,15.5"/>
+  </g>
+  <polygon points="26,29 26,47 42.5,38" fill="#ffffff" filter="url(#psh)"/>
+</svg>

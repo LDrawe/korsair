@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="cdBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2ee6c5"/>
+      <stop offset="100%" stop-color="#008299"/>
+    </linearGradient>
+    <filter id="cdSh" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="1" dy="2" stdDeviation="1.5" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <circle cx="32" cy="32" r="28" fill="url(#cdBg)"/>
+  <g filter="url(#cdSh)" fill="#ffffff">
+    <path d="M 22.5 16 L 44.5 16 L 39.8 24 L 26.8 24 L 22.2 32 L 26.8 40 L 39.8 40 L 44.5 48 L 22.5 48 L 13.5 32 Z"/>
+    <circle cx="44" cy="26.5" r="2.1"/>
+    <circle cx="48.5" cy="34" r="3.2"/>
+    <circle cx="41.5" cy="35.5" r="1.7"/>
+  </g>
+</svg>

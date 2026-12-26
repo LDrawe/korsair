@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="ciC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#20bf6b"/>
+      <stop offset="100%" stop-color="#0fb9b1"/>
+    </linearGradient>
+    <clipPath id="clCC"><circle cx="32" cy="32" r="27"/></clipPath>
+  </defs>
+  <g transform="translate(-4.7407,-4.7407) scale(1.148148)">
+  <circle cx="32" cy="32" r="27" fill="url(#ciC)"/>
+  <g clip-path="url(#clCC)">
+    <polygon points="42,16 66,40 43,65 21,45" fill="#000000" fill-opacity="0.16"/>
+    <path d="M 22 16 C 22 25 42 25 42 32 C 42 39 22 39 22 48" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M 42 16 C 42 25 22 25 22 32 C 22 39 42 39 42 48" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="25" y1="21" x2="39" y2="21" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="25" y1="43" x2="39" y2="43" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>

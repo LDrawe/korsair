@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="cu1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2ee6c5"/>
+      <stop offset="100%" stop-color="#00b4d8"/>
+    </linearGradient>
+    <linearGradient id="cu2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00c4b4"/>
+      <stop offset="100%" stop-color="#008299"/>
+    </linearGradient>
+    <linearGradient id="cu3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0096c7"/>
+      <stop offset="100%" stop-color="#006480"/>
+    </linearGradient>
+    <linearGradient id="cu4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00b4d8"/>
+      <stop offset="100%" stop-color="#48cae4"/>
+    </linearGradient>
+    <linearGradient id="badgeUpd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff9f43"/>
+      <stop offset="100%" stop-color="#ee5253"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="1.5" dy="2.5" stdDeviation="2" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#sh)">
+    <polygon points="18,10 46,10 40,20 23,20" fill="url(#cu1)"/>
+    <polygon points="18,10 23,20 17,30 8,30" fill="url(#cu2)"/>
+    <polygon points="8,30 17,30 23,40 18,50" fill="url(#cu3)"/>
+    <polygon points="18,50 23,40 40,40 46,50" fill="url(#cu4)"/>
+    <polygon points="18,10 23,20 32,10" fill="#5efce8" fill-opacity="0.35"/>
+    <circle cx="44" cy="43" r="13" fill="url(#badgeUpd)"/>
+    <path d="M 44 49 L 44 37.5 M 39.2 42 L 44 37 L 48.8 42" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

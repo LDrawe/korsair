@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   height="48"
+   width="48"
+   version="1.1"
+   id="svg9"
+   sodipodi:docname="preferences-desktop-screensaver.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs9" />
+  <sodipodi:namedview
+     id="namedview9"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="8.4484529"
+     inkscape:cx="-31.12996"
+     inkscape:cy="32.491156"
+     inkscape:window-width="3440"
+     inkscape:window-height="1358"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g9" />
+  <linearGradient
+     gradientUnits="userSpaceOnUse"
+     x1="0"
+     x2="47"
+     y1="23.5"
+     y2="23.5"
+     id="linearGradient3">
+    <stop
+       offset="0"
+       stop-color="#a9a3d4"
+       id="stop1" />
+    <stop
+       offset=".47001833"
+       stop-color="#87baff"
+       id="stop2" />
+    <stop
+       offset="1"
+       stop-color="#89ec85"
+       id="stop3" />
+  </linearGradient>
+  <linearGradient
+     id="a"
+     gradientTransform="matrix(.83333354 0 0 .81375861 -323.12367 599.36476)"
+     gradientUnits="userSpaceOnUse"
+     x1="409.57144"
+     x2="409.57144"
+     y1="542.79797"
+     y2="507.798">
+    <stop
+       offset="0"
+       stop-color="#ff3069"
+       id="stop4" />
+    <stop
+       offset="1"
+       stop-color="#ffa548"
+       id="stop5" />
+  </linearGradient>
+  <g
+     stroke-width="1.317422"
+     transform="matrix(1.199999650171 0 0 1.199999650171 3.176860870631 -1208.208316863007)"
+     id="g9">
+    <rect
+       fill-opacity=".666667"
+       height="27.667791"
+       ry="1.302014"
+       width="36.666676"
+       x="-.980717"
+       y="1013.4235"
+       id="rect5" />
+    <rect
+       fill="url(#a)"
+       height="27.667791"
+       ry="1.302014"
+       width="36.666676"
+       x="-.980717"
+       y="1012.5899"
+       id="rect6" />
+    <g
+       fill="#fff"
+       id="g8">
+      <path
+         d="m17.352621 1030.3523a1.4285695 1.4285694 0 0 0 1.428572-1.4285c0-.7929-.642856-1.4286-1.428572-1.4286a1.4285695 1.4285694 0 0 0 -1.428572 1.4286 1.4285695 1.4285694 0 0 0 1.428572 1.4285m4.285707-6.4286a1.4285695 1.4285694 0 0 1 1.428572 1.4287v7.1427a1.4285695 1.4285694 0 0 1 -1.428572 1.4287h-8.571414a1.4285695 1.4285694 0 0 1 -1.428572-1.4287v-7.1427c0-.7929.642856-1.4287 1.428572-1.4287h.714282v-1.4285a3.5714238 3.5714234 0 0 1 3.571425-3.5714 3.5714238 3.5714234 0 0 1 3.571417 3.5714v1.4285zm-4.285707-3.5713a2.1428543 2.142854 0 0 0 -2.142862 2.1428v1.4285h4.285716v-1.4285a2.1428543 2.142854 0 0 0 -2.142854-2.1428z"
+         fill-opacity=".85098"
+         id="path6" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg height="48" width="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="a" gradientTransform="matrix(.24841536 0 0 .24427878 433.38377 517.17091)" gradientUnits="userSpaceOnUse" x1="10.09375" x2="122.719" y1="107.36093" y2="107.36093">
+      <stop offset="0" stop-color="#1a1a1a" /><stop offset=".11" stop-color="#2c2c2e" /><stop offset=".51" stop-color="#2a2b2d" /><stop offset=".89" stop-color="#323232" /><stop offset="1" stop-color="#171717" />
+    </linearGradient>
+    <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="449.42804" x2="449.54932" y1="540.74573" y2="518.40662">
+      <stop offset="0" stop-color="#b6b9bf" /><stop offset="1" stop-color="#dddfe2" />
+    </linearGradient>
+    <linearGradient id="c" gradientTransform="matrix(.50539571 0 0 1 229.14839 2.166555)" gradientUnits="userSpaceOnUse" x1="451.02078" x2="451.02078" y1="544.14978" y2="543.0885">
+      <stop offset="0" stop-color="#1d99f3" /><stop offset="1" stop-color="#58b8ff" />
+    </linearGradient>
+    <linearGradient id="d" gradientUnits="userSpaceOnUse" x1="467.17453" x2="467.17453" y1="546.953375" y2="544.830825">
+      <stop offset="0" stop-color="#040404" /><stop offset="1" stop-color="#121212" stop-opacity=".908" />
+    </linearGradient>
+    <linearGradient id="pG" x1="24" y1="22" x2="24" y2="10" gradientUnits="userSpaceOnUse"><stop stop-color="#27ad60" offset="0"/><stop stop-color="#58d68d" offset="1"/></linearGradient>
+    <linearGradient id="pB" x1="24" y1="22" x2="24" y2="10" gradientUnits="userSpaceOnUse"><stop stop-color="#1190d9" offset="0"/><stop stop-color="#73c4ef" offset="1"/></linearGradient>
+    <linearGradient id="pY" x1="24" y1="33" x2="24" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="#f59e0b" offset="0"/><stop stop-color="#fcd34d" offset="1"/></linearGradient>
+    <linearGradient id="pP" x1="24" y1="33" x2="24" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="#8e44ad" offset="0"/><stop stop-color="#af7ac4" offset="1"/></linearGradient>
+    <linearGradient id="pSh" x1="15" y1="15" x2="36" y2="36" gradientUnits="userSpaceOnUse"><stop stop-color="#000" stop-opacity="0.22"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g transform="matrix(1.1020312 0 0 .79718997 49.838937 -799.431268)">
+    <path d="m435.89128 541.07281.24841 3.91531c0 .40601.33238.73288.74525.73288h25.99045c.41287 0 .74526-.32687.74526-.73288l.24841-3.91531z" fill="url(#a)" transform="matrix(1.524175 0 0 2.1070115 -709.1455 -87.847331)" />
+    <path d="m438.12877 518.12187h23.25963c.41287 0 .74526.32687.74526.73287l1.739 22.0998c0 .406-.33237.73288-.74524.73288h-26.48903c-.41287 0-.74524-.32688-.74524-.73288l1.49038-22.09974c0-.406.33238-.73293.74524-.73293z" fill="url(#b)" transform="matrix(1.524175 0 0 2.1070115 -709.1455 -87.847331)" />
+    <rect fill="url(#c)" height=".768874" ry=".384437" transform="matrix(1.524175 0 0 2.1070115 -719.32637 -92.300435)" width="11.463281" x="450.87326" y="545.61273" />
+    <ellipse cx="467.08929" cy="546.02448" fill="url(#d)" opacity=".452" rx="1.06128" ry="1.061274" transform="matrix(1.524175 0 0 2.1070115 -719.32637 -92.300435)" />
+  </g>
+  <g transform="translate(0 -1.5)">
+    <circle cx="25.2" cy="22.8" r="12.2" fill="url(#pSh)"/>
+    <path d="M24 9.5A12 12 0 0 0 12 21.5h12V9.5z" fill="url(#pG)"/>
+    <path d="M24 9.5A12 12 0 0 1 36 21.5H24V9.5z" fill="url(#pB)"/>
+    <path d="M12 21.5A12 12 0 0 0 24 33.5v-12H12z" fill="url(#pY)"/>
+    <path d="M36 21.5A12 12 0 0 1 24 33.5v-12h12z" fill="url(#pP)"/>
+    <circle cx="24" cy="21.5" r="4.6" fill="#e2e8f0" stroke="#94a3b8" stroke-width="0.9"/>
+    <circle cx="24" cy="21.5" r="2" fill="#475569"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="wpSky" x1="385.43" y1="510.41" x2="431.29" y2="535.22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="52%" stop-color="#2ee6c5"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <g transform="matrix(.91618 0 0 .91618 -350.32 -457.65)">
+    <rect x="402.22549" y="534.82617" width="14.000523" height="11.999825" fill="#747474"/>
+    <rect x="385.42868" y="510.40808" width="45.858166" height="24.815821" fill="url(#wpSky)" stroke="#000000" stroke-width="1.09148857" stroke-linejoin="round"/>
+    <polygon points="386.0,534.6 399.5,519.2 411.5,529.0 420.5,520.2 430.7,534.6" fill="#0f172a" fill-opacity="0.52"/>
+    <polygon points="403.5,534.6 420.5,520.2 430.7,534.6" fill="#0f172a" fill-opacity="0.80"/>
+    <rect x="395.79318" y="546.82599" width="25.867374" height="1.177" rx="0.588" ry="0.588" fill="#acacac" fill-opacity="0.836"/>
+  </g>
+</svg>

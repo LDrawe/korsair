@@ -1,0 +1,24 @@
+<svg viewBox="0 0 48 48" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="psBg" x1="24" y1="42" x2="24" y2="6" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#232730"/>
+      <stop offset="1" stop-color="#3a4250"/>
+    </linearGradient>
+    <linearGradient id="psBar" x1="24" y1="40" x2="24" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0284c7"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="6" width="44" height="36" rx="3.5" fill="url(#psBg)"/>
+  <rect x="5" y="34.5" width="38" height="5" rx="2.5" fill="url(#psBar)"/>
+  <circle cx="8.5" cy="37" r="1.4" fill="#ffffff"/>
+  <rect x="13" y="36" width="11" height="2" rx="1" fill="#e0f2fe"/>
+  <g transform="translate(1 1.2)" fill="#000" fill-opacity="0.2">
+    <path d="M27.5 11.5l-2.6 2.6 4.2 4.2-4.4 4.8 2.8 2.5 6.8-7.4-6.8-6.7z"/>
+    <circle cx="18.5" cy="14.5" r="1.8"/><circle cx="16" cy="21" r="2.4"/><circle cx="20.2" cy="26.5" r="2.8"/>
+  </g>
+  <path d="M27.5 11.5l-2.6 2.6 4.2 4.2-4.4 4.8 2.8 2.5 6.8-7.4-6.8-6.7z" fill="#38bdf8"/>
+  <circle cx="18.5" cy="14.5" r="1.8" fill="#e2e8f0"/>
+  <circle cx="16" cy="21" r="2.4" fill="#e2e8f0"/>
+  <circle cx="20.2" cy="26.5" r="2.8" fill="#e2e8f0"/>
+</svg>

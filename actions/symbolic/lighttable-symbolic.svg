@@ -1,0 +1,10 @@
+<svg viewBox="0 0 22 22" width="22" height="22" xmlns="http://www.w3.org/2000/svg">
+  <style id="current-color-scheme" type="text/css">
+    .ColorScheme-Text { color: #232629; }
+    .ColorScheme-NeutralText { color: #f59e0b; }
+  </style>
+  <circle cx="11" cy="11" r="8" fill="#1e293b"/>
+  <path class="ColorScheme-NeutralText" fill="currentColor" d="M11 3a8 8 0 0 0 0 16V3z"/>
+  <circle cx="14.6" cy="8.5" r="0.9" fill="#e2e8f0"/>
+  <circle cx="13.5" cy="13.2" r="0.65" fill="#e2e8f0"/>
+</svg>

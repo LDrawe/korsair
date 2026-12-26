@@ -1,0 +1,8 @@
+<svg viewBox="0 0 22 22" width="22" height="22" xmlns="http://www.w3.org/2000/svg">
+  <style id="current-color-scheme" type="text/css">
+    .ColorScheme-Text { color: #232629; }
+    .ColorScheme-NegativeText { color: #da4453; }
+  </style>
+  <path class="ColorScheme-Text" fill="currentColor" d="M13.2 4.1a3.7 3.7 0 0 1 5.2 5.2l-2 2-1.1-1.1 2-2a2.1 2.1 0 0 0-3-3l-2 2-1.1-1.1 2-2zm-4.4 13.8a3.7 3.7 0 0 1-5.2-5.2l2-2 1.1 1.1-2 2a2.1 2.1 0 0 0 3 3l2-2 1.1 1.1-2 2z"/>
+  <path class="ColorScheme-NegativeText" fill="currentColor" d="M4.2 3.1a.8.8 0 0 0-.55 1.37l13.9 13.9a.8.8 0 1 0 1.13-1.13l-13.9-13.9a.8.8 0 0 0-.58-.24z"/>
+</svg>

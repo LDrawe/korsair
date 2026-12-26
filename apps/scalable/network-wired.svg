@@ -1,0 +1,19 @@
+<svg viewBox="0 0 64 64" width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="eth" x1="32" y1="54" x2="32" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d5dde6"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#eth)">
+    <rect x="24" y="10" width="16" height="14" rx="2.5"/>
+    <rect x="30" y="24" width="4" height="8"/>
+    <rect x="12" y="30" width="40" height="4" rx="2"/>
+    <rect x="12" y="32" width="4" height="8"/>
+    <rect x="30" y="32" width="4" height="8"/>
+    <rect x="48" y="32" width="4" height="8"/>
+    <rect x="6" y="40" width="16" height="14" rx="2.5"/>
+    <rect x="24" y="40" width="16" height="14" rx="2.5"/>
+    <rect x="42" y="40" width="16" height="14" rx="2.5"/>
+  </g>
+</svg>

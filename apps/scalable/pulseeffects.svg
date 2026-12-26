@@ -1,0 +1,17 @@
+<svg viewBox="0 0 48 48" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="peA" x1="24" y1="46" x2="24" y2="2" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1378c2"/>
+      <stop offset="1" stop-color="#58c7e3"/>
+    </linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="22.5" fill="url(#peA)"/>
+  <g fill="#f1f5f9">
+    <rect x="13" y="11" width="3.2" height="26" rx="1.6" opacity="0.85"/>
+    <rect x="22.4" y="11" width="3.2" height="26" rx="1.6" opacity="0.85"/>
+    <rect x="31.8" y="11" width="3.2" height="26" rx="1.6" opacity="0.85"/>
+    <circle cx="14.6" cy="27" r="4.2"/>
+    <circle cx="24" cy="17" r="4.2"/>
+    <circle cx="33.4" cy="31" r="4.2"/>
+  </g>
+</svg>

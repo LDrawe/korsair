@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="vCone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffaa4c"/>
+      <stop offset="55%" stop-color="#ff7b1c"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="vBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff8c2b"/>
+      <stop offset="100%" stop-color="#d9480f"/>
+    </linearGradient>
+    <linearGradient id="vLip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c2410c"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </linearGradient>
+  </defs>
+  <path d="M 10 49 L 54 49 L 55.6 54.4 C 56 56.2 54.6 58 52.6 58 L 11.4 58 C 9.4 58 8 56.2 8.4 54.4 Z" fill="url(#vLip)"/>
+  <path d="M 14.5 42 L 49.5 42 C 51.3 42 52.9 43.2 53.4 45 L 55.6 52.4 C 56.1 54.2 54.7 56 52.7 56 L 11.3 56 C 9.3 56 7.9 54.2 8.4 52.4 L 10.6 45 C 11.1 43.2 12.7 42 14.5 42 Z" fill="url(#vBase)"/>
+  <path d="M 28.4 8.2 C 28.9 6.6 30.3 5.5 32 5.5 C 33.7 5.5 35.1 6.6 35.6 8.2 L 47.4 48.2 C 47.4 50.2 40.5 51.8 32 51.8 C 23.5 51.8 16.6 50.2 16.6 48.2 Z" fill="url(#vCone)"/>
+  <path d="M 25.3 18.6 C 27.4 19.4 29.7 19.8 32 19.8 C 34.3 19.8 36.6 19.4 38.7 18.6 L 41.0 26.4 C 38.3 27.5 35.2 28.0 32 28.0 C 28.8 28.0 25.7 27.5 23.0 26.4 Z" fill="#ffffff"/>
+  <path d="M 20.9 33.6 C 24.1 34.8 28.0 35.4 32 35.4 C 36.0 35.4 39.9 34.8 43.1 33.6 L 45.4 41.4 C 41.7 42.9 37.0 43.6 32 43.6 C 27.0 43.6 22.3 42.9 18.6 41.4 Z" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,8 @@
+icon-theme.cache
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local migration scripts and audit reports (not part of the distributed icon theme)
+scripts/
+docs/

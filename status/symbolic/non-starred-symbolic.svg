@@ -1,0 +1,13 @@
+<svg enable-background="new" height="22" width="22" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 22 22">
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color: #232629; }</style>
+  <g transform="translate(0.3333 0.2500) scale(1.333333)">
+  
+  <filter id="a" color-interpolation-filters="sRGB">
+    <feBlend in2="BackgroundImage" mode="darken" />
+  </filter>
+  <g transform="translate(-265.0004 211.00336)">
+    <path d="m273.0004-208.70946-1.58936 4.1206-4.41064.23731 3.4292 2.78613-1.13672 4.26856 1.22461-.79395 2.48291-1.60694 3.70752 2.40089-1.13672-4.26856 3.4292-2.78613-4.41064-.23731z" fill="currentColor" opacity=".35"  class="ColorScheme-Text"/>
+    <g filter="url(#a)" />
+  </g>
+</g>
+</svg>

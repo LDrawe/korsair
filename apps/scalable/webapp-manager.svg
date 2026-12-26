@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="waBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5968"/>
+      <stop offset="55%" stop-color="#353e4b"/>
+      <stop offset="100%" stop-color="#1f252e"/>
+    </linearGradient>
+    <linearGradient id="waGlobe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#53d0ff"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="9" fill="url(#waBg)"/>
+  <circle cx="32" cy="30" r="14" fill="url(#waGlobe)" fill-opacity="0.28"/>
+  <circle cx="32" cy="30" r="11" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-opacity="0.7"/>
+  <ellipse cx="32" cy="30" rx="5.5" ry="11" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.7"/>
+  <line x1="21" y1="30" x2="43" y2="30" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.7"/>
+  <path d="M 22 45.5 L 43 45.5 C 46.8 45.5 49.5 42.9 49.5 39.4 C 49.5 36.2 47 33.6 43.8 33.4 C 42.6 29.2 38.8 26.2 34.2 26.2 C 29.3 26.2 25.2 29.6 24.4 34.2 C 20.6 34.5 17.5 37.3 17.5 40.9 C 17.5 43.5 19.4 45.5 22 45.5 Z" fill="#000000" fill-opacity="0.24" transform="translate(0,1.5)"/>
+  <path d="M 22 45.5 L 43 45.5 C 46.8 45.5 49.5 42.9 49.5 39.4 C 49.5 36.2 47 33.6 43.8 33.4 C 42.6 29.2 38.8 26.2 34.2 26.2 C 29.3 26.2 25.2 29.6 24.4 34.2 C 20.6 34.5 17.5 37.3 17.5 40.9 C 17.5 43.5 19.4 45.5 22 45.5 Z" fill="#ffffff"/>
+</svg>

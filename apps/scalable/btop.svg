@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b303a"/>
+      <stop offset="100%" stop-color="#1b1f26"/>
+    </linearGradient>
+    <linearGradient id="r1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff4d4d"/>
+      <stop offset="100%" stop-color="#e52d27"/>
+    </linearGradient>
+    <linearGradient id="r2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e52d27"/>
+      <stop offset="100%" stop-color="#c01c1c"/>
+    </linearGradient>
+    <linearGradient id="r3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b31217"/>
+      <stop offset="100%" stop-color="#8b0000"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="1.5" dy="2.5" stdDeviation="2" flood-color="#000" flood-opacity="0.32"/>
+    </filter>
+    <filter id="insh" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="1.2" dy="1.8" stdDeviation="1.2" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="11" fill="url(#bg)" filter="url(#sh)"/>
+  <g filter="url(#insh)">
+    <rect x="17" y="14" width="26" height="6.5" rx="2" fill="url(#r1)"/>
+    <rect x="17" y="22.5" width="11" height="5.5" rx="1.8" fill="url(#r2)"/>
+    <rect x="34" y="22.5" width="12" height="5.5" rx="1.8" fill="url(#r1)"/>
+    <rect x="17" y="30" width="28" height="6" rx="2" fill="url(#r2)"/>
+    <rect x="17" y="38" width="11" height="5.5" rx="1.8" fill="url(#r3)"/>
+    <rect x="35" y="38" width="12" height="5.5" rx="1.8" fill="url(#r2)"/>
+    <rect x="17" y="45.5" width="27" height="6" rx="2" fill="url(#r3)"/>
+  </g>
+</svg>

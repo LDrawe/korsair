@@ -1,0 +1,11 @@
+<svg viewBox="0 0 22 22" width="22" height="22" xmlns="http://www.w3.org/2000/svg">
+  <style id="current-color-scheme" type="text/css">
+    .ColorScheme-Text { color: #232629; }
+    .ColorScheme-NeutralText { color: #f59e0b; }
+  </style>
+  <g transform="translate(0 0.2)">
+    <path class="ColorScheme-NeutralText" fill="currentColor" d="M11 6.4a4.4 4.4 0 0 1 4.4 4.4c0 1.62-.88 3.04-2.2 3.8v1.32a.73.73 0 0 1-.73.73H9.53a.73.73 0 0 1-.73-.73V14.6c-1.32-.76-2.2-2.18-2.2-3.8A4.4 4.4 0 0 1 11 6.4z"/>
+    <path class="ColorScheme-NeutralText" fill="currentColor" opacity="0.85" d="M16.8 10.05H19v1.45h-2.2v-1.45zM3 10.05h2.2v1.45H3v-1.45zM11.73 2.8V5h-1.46V2.8h1.46zM5.85 4.62l1.55 1.56-1.03 1.03-1.55-1.55 1.03-1.04zM14.6 6.18l1.55-1.56 1.03 1.04-1.55 1.55-1.03-1.03z"/>
+    <path class="ColorScheme-Text" fill="currentColor" d="M12.47 17.4v.73a.73.73 0 0 1-.73.73h-1.48a.73.73 0 0 1-.73-.73v-.73h2.94z"/>
+  </g>
+</svg>
