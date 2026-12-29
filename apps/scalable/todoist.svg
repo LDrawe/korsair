@@ -1,8 +1,20 @@
-<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
- <linearGradient id="a" x2="1" gradientTransform="matrix(0 -43.3373 43.3373 0 302.963 45.6687)" gradientUnits="userSpaceOnUse">
-  <stop stop-color="#880a00" offset="0"/>
-  <stop stop-color="#c2352a" offset="1"/>
- </linearGradient>
- <path d="m45.668 8.56c0-3.438-2.79-6.228-6.228-6.228h-30.88c-3.438 0-6.228 2.79-6.228 6.228v30.88c0 3.438 2.79 6.228 6.228 6.228h30.88c3.438 0 6.228-2.79 6.228-6.228z" fill="url(#a)"/>
- <path d="m30.172 7.17c-.336-.014-.67.053-.975.193l-18.315 10.275-8.55-3.946v4.699l7.639 3.525c.558.257 1.199.262 1.76.013l19.199-10.666c2.093-.895 1.517-4.008-.758-4.094zm0 8.532c-.335-.013-.669.054-.975.194l-18.315 10.275-8.55-3.947v4.7l7.639 3.525c.558.257 1.199.261 1.76.012l19.199-10.666c2.093-.895 1.517-4.007-.758-4.093zm0 8.533c-.335-.013-.669.053-.975.194l-18.315 10.274-8.55-3.946v4.7l7.639 3.524c.558.258 1.199.262 1.76.013l19.199-10.666c2.093-.895 1.517-4.008-.758-4.094z" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 2 60 60" width="64" height="64">
+  <defs>
+    <linearGradient id="tdBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7594e"/>
+      <stop offset="55%" stop-color="#db352c"/>
+      <stop offset="100%" stop-color="#a81d18"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="28" fill="url(#tdBg)"/>
+  <g fill="none" stroke="#000000" stroke-opacity="0.24" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 1.6)">
+    <path d="M 16 23.5 L 24 27.5 L 47 16.5"/>
+    <path d="M 16 33.5 L 24 37.5 L 47 26.5"/>
+    <path d="M 16 43.5 L 24 47.5 L 47 36.5"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 16 23.5 L 24 27.5 L 47 16.5"/>
+    <path d="M 16 33.5 L 24 37.5 L 47 26.5"/>
+    <path d="M 16 43.5 L 24 47.5 L 47 36.5"/>
+  </g>
 </svg>

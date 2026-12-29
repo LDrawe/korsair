@@ -1,35 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="48" height="48">
-	<defs>
-		<linearGradient id="frontGrad" x1="0" y1="1" x2="0" y2="0">
-			<stop stop-color="#197CF1" offset="0" />
-			<stop stop-color="#20BCFA" offset="1" />
-		</linearGradient>
-		<linearGradient id="backGrad" x1="0" y1="0" x2="1" y2="0">
-			<stop stop-color="#3889E9" offset="0" />
-			<stop stop-color="#5ea5fb" offset="1" />
-		</linearGradient>
-		<linearGradient id="leftfrontfoldGrad" xlink:href="#frontGrad" x1="0" y1="0" x2="1" y2="0" />
-		<linearGradient id="rightfrontfoldGrad" xlink:href="#frontGrad" x1="1" y1="0" x2="0" y2="0" />
-		<linearGradient id="rightbackfoldGrad" xlink:href="#backGrad" x1="1" y1="0" x2="0" y2="0" />
-		<linearGradient id="leftbackfoldGrad" xlink:href="#backGrad" x1="0" y1="0" x2="1" y2="0" />
-		<linearGradient id="handleGrad" x1="0" y1="1" x2="0" y2="0">
-			<stop stop-color="#E6E6E6" offset="0" />
-			<stop stop-color="#FFF" offset="1" />
-		</linearGradient>
-		<clipPath id="frontClip">
-			<rect x="2" y="9" width="44" height="37" />
-		</clipPath>
-	</defs>
-
-	<rect id="back" x="4" y="3" width="40" height="10" fill="url(#backGrad)" />
-	<polygon id="leftbackfold" fill="url(#leftbackfoldGrad)" points="4,3 4,30 7.5,5.5" />
-	<polygon id="rightbackfold" fill="url(#rightbackfoldGrad)" points="44,3 44,8 40.5,5.5" />
-	<polygon id="shadow" points="7.5,5.5 15.2,11 4,11" fill="#000" opacity="0.08"  />
-	<rect id="frontnew" fill="url(#frontGrad)" x="2" y="6" width="44" height="40" rx="3" clip-path="url(#frontClip)" />
-	<polygon id="rightfrontfold" points="46,9 40.5,9 40.5,5.5" fill="url(#rightfrontfoldGrad)" />
-	<polygon id="leftfrontfold" points="7.5,5.5 2,9 7.5,9" fill="url(#leftfrontfoldGrad)" />
-	<circle class="hole" cx="14" cy="14" r="2" fill="#000" opacity="0.3" />
-	<circle class="hole" cx="34" cy="14" r="2" fill="#000" opacity="0.3" />
-	<path id="handle" d="M 34,13 a 10,10 0 1,0 -20,0" fill="none" stroke="url(#handleGrad)" stroke-width="2.4" stroke-linecap="round"  />
-	<path id="symbol" d="m 19.264891,20.764034 a 1.2912988,1.2873121 0 0 0 -1.290652,1.287407 1.2912988,1.2873121 0 0 0 1.290652,1.287396 1.2912988,1.2873121 0 0 0 1.292282,-1.287396 1.2912988,1.2873121 0 0 0 -1.292282,-1.287407 z m 7.318044,0 L 24.133796,23.205 27.901325,26.959541 24,31.384522 l 2.582935,2.253416 6.02576,-6.866068 z m -9.039456,6.007836 a 2.1521546,2.1455275 0 0 0 -2.152174,2.145627 2.1521546,2.1455275 0 0 0 2.152174,2.145638 2.1521546,2.1455275 0 0 0 2.152173,-2.145638 2.1521546,2.1455275 0 0 0 -2.152173,-2.145627 z m 3.873586,6.007837 A 2.5825865,2.5746331 0 0 0 18.83413,35.354388 2.5825865,2.5746331 0 0 0 21.417065,37.929191 2.5825865,2.5746331 0 0 0 24,35.354388 2.5825865,2.5746331 0 0 0 21.417065,32.779707 Z" fill="#FFF" opacity="0.8" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="pdBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b5cb8"/>
+      <stop offset="100%" stop-color="#124085"/>
+    </linearGradient>
+    <linearGradient id="pdFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3bb5ff"/>
+      <stop offset="55%" stop-color="#2086ea"/>
+      <stop offset="100%" stop-color="#155ec4"/>
+    </linearGradient>
+    <linearGradient id="pdHandle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d5e2f0"/>
+    </linearGradient>
+    <linearGradient id="pdEmblem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d8ecff"/>
+    </linearGradient>
+  </defs>
+  <path d="M 9.5 11.5 L 54.5 11.5 L 56.5 19.5 L 7.5 19.5 Z" fill="url(#pdBack)"/>
+  <path d="M 7.5 16.5 L 56.5 16.5 L 59 54.5 C 59.2 57.6 56.7 60 53.6 60 L 10.4 60 C 7.3 60 4.8 57.6 5 54.5 Z" fill="url(#pdFront)"/>
+  <circle cx="21.5" cy="22.8" r="2.7" fill="#0d3873" fill-opacity="0.5"/>
+  <circle cx="42.5" cy="22.8" r="2.7" fill="#0d3873" fill-opacity="0.5"/>
+  <path d="M 21.5 22.8 A 10.5 10.5 0 0 1 42.5 22.8" fill="none" stroke="url(#pdHandle)" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="m 19.264891,20.764034 a 1.2912988,1.2873121 0 0 0 -1.290652,1.287407 1.2912988,1.2873121 0 0 0 1.290652,1.287396 1.2912988,1.2873121 0 0 0 1.292282,-1.287396 1.2912988,1.2873121 0 0 0 -1.292282,-1.287407 z m 7.318044,0 L 24.133796,23.205 27.901325,26.959541 24,31.384522 l 2.582935,2.253416 6.02576,-6.866068 z m -9.039456,6.007836 a 2.1521546,2.1455275 0 0 0 -2.152174,2.145627 2.1521546,2.1455275 0 0 0 2.152174,2.145638 2.1521546,2.1455275 0 0 0 2.152173,-2.145638 2.1521546,2.1455275 0 0 0 -2.152173,-2.145627 z m 3.873586,6.007837 A 2.5825865,2.5746331 0 0 0 18.83413,35.354388 2.5825865,2.5746331 0 0 0 21.417065,37.929191 2.5825865,2.5746331 0 0 0 24,35.354388 2.5825865,2.5746331 0 0 0 21.417065,32.779707 Z" fill="#000000" fill-opacity="0.2" transform="translate(0.32 3.1) scale(1.32)"/>
+  <path d="m 19.264891,20.764034 a 1.2912988,1.2873121 0 0 0 -1.290652,1.287407 1.2912988,1.2873121 0 0 0 1.290652,1.287396 1.2912988,1.2873121 0 0 0 1.292282,-1.287396 1.2912988,1.2873121 0 0 0 -1.292282,-1.287407 z m 7.318044,0 L 24.133796,23.205 27.901325,26.959541 24,31.384522 l 2.582935,2.253416 6.02576,-6.866068 z m -9.039456,6.007836 a 2.1521546,2.1455275 0 0 0 -2.152174,2.145627 2.1521546,2.1455275 0 0 0 2.152174,2.145638 2.1521546,2.1455275 0 0 0 2.152173,-2.145638 2.1521546,2.1455275 0 0 0 -2.152173,-2.145627 z m 3.873586,6.007837 A 2.5825865,2.5746331 0 0 0 18.83413,35.354388 2.5825865,2.5746331 0 0 0 21.417065,37.929191 2.5825865,2.5746331 0 0 0 24,35.354388 2.5825865,2.5746331 0 0 0 21.417065,32.779707 Z" fill="url(#pdEmblem)" transform="translate(0.32 1.5) scale(1.32)"/>
 </svg>

@@ -1,8 +1,26 @@
-<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
- <linearGradient id="a" x2="1" gradientTransform="matrix(-.28017 -37.8792 37.8792 -.28017 26.7351 43.3982)" gradientUnits="userSpaceOnUse">
-  <stop stop-color="#cfcfcf" offset="0"/>
-  <stop stop-color="#ffffff" offset="1"/>
- </linearGradient>
- <path d="m15.871 43.359h15.518c3.483 0 6.823-1.383 9.286-3.846s3.847-5.803 3.847-9.286v-11.194c0-0.895-0.727-1.621-1.622-1.621s-1.622 0.726-1.622 1.621v11.194c0 2.623-1.042 5.138-2.896 6.992-1.855 1.855-4.37 2.897-6.993 2.897h-15.518c-0.895 0-1.622 0.726-1.622 1.622 0 0.895 0.727 1.621 1.622 1.621zm-5.406-5.405h20.14c4.7 0 8.511-3.811 8.511-8.511v-15.815c0-0.895-0.727-1.622-1.622-1.622s-1.622 0.727-1.622 1.622v15.814c0 2.91-2.358 5.268-5.267 5.268h-20.14c-0.895 0-1.621 0.727-1.621 1.622s0.726 1.622 1.621 1.622zm23.245-29.192c0-1.791-1.452-3.243-3.243-3.243h-24.867c-1.791 0-3.243 1.452-3.243 3.243v20.542c0 1.792 1.452 3.244 3.243 3.244h24.867c1.791 0 3.243-1.452 3.243-3.244z" fill="url(#a)"/>
- <path d="m5.6 8.762h24.866v20.542h-24.866z" fill="#3f3f3f"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 56 56" width="64" height="64">
+  <defs>
+    <linearGradient id="goBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5a6578"/>
+      <stop offset="100%" stop-color="#363d4a"/>
+    </linearGradient>
+    <linearGradient id="goFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a4250"/>
+      <stop offset="100%" stop-color="#1e232b"/>
+    </linearGradient>
+    <linearGradient id="goBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5df2a8"/>
+      <stop offset="100%" stop-color="#1db573"/>
+    </linearGradient>
+  </defs>
+  <rect x="13" y="16" width="44" height="36" rx="7" fill="url(#goBack)"/>
+  <rect x="7" y="11" width="44" height="36" rx="7" fill="#000000" fill-opacity="0.25" transform="translate(0 1.6)"/>
+  <rect x="7" y="11" width="44" height="36" rx="7" fill="url(#goFront)"/>
+  <rect x="13" y="17" width="14" height="4" rx="2" fill="#4da6ff"/>
+  <rect x="30" y="17" width="15" height="4" rx="2" fill="#ffae42"/>
+  <rect x="13" y="33" width="5" height="8" rx="1.5" fill="url(#goBar)"/>
+  <rect x="20.5" y="29" width="5" height="12" rx="1.5" fill="url(#goBar)"/>
+  <rect x="28" y="31" width="5" height="10" rx="1.5" fill="url(#goBar)"/>
+  <rect x="35.5" y="25" width="5" height="16" rx="1.5" fill="url(#goBar)"/>
+  <rect x="43" y="27" width="3.5" height="14" rx="1.5" fill="#5df2a8" fill-opacity="0.65"/>
 </svg>

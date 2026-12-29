@@ -1,17 +1,12 @@
-<svg style="clip-rule:evenodd;fill-rule:evenodd;stroke-linecap:square" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
- <g transform="matrix(.970798 0 0 .970798 .700854 .700854)">
-  <path d="m45.668 8.56c0-3.438-2.79-6.228-6.228-6.228h-30.88c-3.438 0-6.228 2.79-6.228 6.228v30.88c0 3.438 2.79 6.228 6.228 6.228h30.88c3.438 0 6.228-2.79 6.228-6.228v-30.88z" style="fill:url(#_Linear1)"/>
- </g>
- <path d="M4.439,20L14,20L18,33.487L23.119,14.797L26.5,25L30,14.571L34,28L43.633,28" style="fill:none;stroke-width:3.3px;stroke:rgb(231,240,255)"/>
- <path d="m45.668 8.56c0-3.438-2.79-6.228-6.228-6.228h-30.88c-3.438 0-6.228 2.79-6.228 6.228v30.88c0 3.438 2.79 6.228 6.228 6.228h30.88c3.438 0 6.228-2.79 6.228-6.228v-30.88zm-3.107 0.303c0-1.854-1.505-3.359-3.359-3.359h-30.332c-1.854 0-3.359 1.505-3.359 3.359v30.332c0 1.853 1.505 3.358 3.359 3.358h30.332c1.854 0 3.359-1.505 3.359-3.358v-30.332z" style="fill:url(#_Linear2)"/>
- <defs>
-  <linearGradient id="_Linear1" x2="1" gradientTransform="matrix(2.65364e-15,-43.3373,43.3373,2.65364e-15,201.9,45.6687)" gradientUnits="userSpaceOnUse">
-   <stop style="stop-color:rgb(15,70,140)" offset="0"/>
-   <stop style="stop-color:rgb(86,197,250)" offset="1"/>
-  </linearGradient>
-  <linearGradient id="_Linear2" x2="1" gradientTransform="matrix(2.39998e-15,-39.1947,39.1947,2.39998e-15,184.931,43.6261)" gradientUnits="userSpaceOnUse">
-   <stop style="stop-color:rgb(201,220,229)" offset="0"/>
-   <stop style="stop-color:white" offset="1"/>
-  </linearGradient>
- </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="vbBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3da4f5"/>
+      <stop offset="55%" stop-color="#2172cc"/>
+      <stop offset="100%" stop-color="#144c94"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="url(#vbBg)"/>
+  <path d="M 11 33 L 18.5 33 L 24 48 L 31 18 L 37.5 39 L 42.5 25 L 47 33 L 53 33" fill="none" stroke="#000000" stroke-opacity="0.24" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 1.8)"/>
+  <path d="M 11 33 L 18.5 33 L 24 48 L 31 18 L 37.5 39 L 42.5 25 L 47 33 L 53 33" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

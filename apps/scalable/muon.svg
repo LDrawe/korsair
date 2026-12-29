@@ -1,9 +1,22 @@
-<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
- <linearGradient id="a" x2="1" gradientTransform="matrix(0 -43.1762 43.1762 0 24 45.6179)" gradientUnits="userSpaceOnUse">
-  <stop stop-color="#c3872e" offset="0"/>
-  <stop stop-color="#e3b36b" offset="1"/>
- </linearGradient>
- <path d="m39.44 45.668h-30.88c-3.438 0-6.228-2.79-6.228-6.228v-30.88c0-3.438 2.79-6.228 6.228-6.228h30.88c3.438 0 6.228 2.79 6.228 6.228v30.88c0 3.438-2.79 6.228-6.228 6.228z" fill="url(#a)"/>
- <path d="m14 18.606v19.394h-4v-26c0-.881.577-1.659 1.42-1.914.844-.256 1.755.071 2.244.805l10.336 15.503 10.336-15.503c.489-.734 1.4-1.061 2.244-.805.843.255 1.42 1.033 1.42 1.914v26h-4v-19.394l-8.336 12.503c-.371.557-.995.891-1.664.891s-1.293-.334-1.664-.891z" fill="#fff" fill-opacity=".5"/>
- <path d="m26 24h4.404l-4.74 7.109c-.792 1.188-2.536 1.188-3.328 0l-4.74-7.109h4.404v-8h4z" fill="#383838" fill-rule="nonzero"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 56 56" width="64" height="64">
+  <defs>
+    <linearGradient id="muBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2ac4b"/>
+      <stop offset="55%" stop-color="#de8b26"/>
+      <stop offset="100%" stop-color="#ba6914"/>
+    </linearGradient>
+    <linearGradient id="muM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f7e3c6"/>
+    </linearGradient>
+    <linearGradient id="muArr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3f4754"/>
+      <stop offset="100%" stop-color="#22262e"/>
+    </linearGradient>
+  </defs>
+  <rect x="7" y="7" width="50" height="50" rx="11" fill="url(#muBg)"/>
+  <path d="M 17 47 L 17 19 L 23.2 19 L 32 32.5 L 40.8 19 L 47 19 L 47 47 L 41.2 47 L 41.2 28.6 L 32 42.2 L 22.8 28.6 L 22.8 47 Z" fill="#000000" fill-opacity="0.2" transform="translate(0 1.8)"/>
+  <path d="M 17 47 L 17 19 L 23.2 19 L 32 32.5 L 40.8 19 L 47 19 L 47 47 L 41.2 47 L 41.2 28.6 L 32 42.2 L 22.8 28.6 L 22.8 47 Z" fill="url(#muM)"/>
+  <path d="M 29.6 32.5 L 34.4 32.5 L 34.4 42.5 L 38.6 42.5 L 32 49.5 L 25.4 42.5 L 29.6 42.5 Z" fill="#000000" fill-opacity="0.22" transform="translate(0 1.4)"/>
+  <path d="M 29.6 32.5 L 34.4 32.5 L 34.4 42.5 L 38.6 42.5 L 32 49.5 L 25.4 42.5 L 29.6 42.5 Z" fill="url(#muArr)"/>
 </svg>

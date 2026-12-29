@@ -1,1 +1,26 @@
-androidstudio.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="asBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3cd686"/>
+      <stop offset="55%" stop-color="#1ca366"/>
+      <stop offset="100%" stop-color="#116b4a"/>
+    </linearGradient>
+    <linearGradient id="asMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d2e6dc"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="29.5" fill="url(#asBg)"/>
+  <g transform="translate(0 1.6)" fill="#000000" fill-opacity="0.24">
+    <rect x="29.8" y="9.5" width="4.4" height="6" rx="2"/>
+    <path d="M 29.5 21 L 34.5 21 L 44.5 47.5 L 41.8 52 L 38.2 47 L 32 28.5 L 25.8 47 L 22.2 52 L 19.5 47.5 Z"/>
+    <rect x="18.5" y="34.5" width="27" height="3.8" rx="1.9"/>
+    <circle cx="32" cy="19.5" r="5.5"/>
+  </g>
+  <rect x="29.8" y="9.5" width="4.4" height="6" rx="2" fill="url(#asMetal)"/>
+  <path d="M 29.5 21 L 34.5 21 L 44.5 47.5 L 41.8 52 L 38.2 47 L 32 28.5 L 25.8 47 L 22.2 52 L 19.5 47.5 Z" fill="url(#asMetal)"/>
+  <rect x="18.5" y="34.5" width="27" height="3.8" rx="1.9" fill="#e6f7ee"/>
+  <circle cx="32" cy="36.4" r="3.2" fill="#ffffff"/>
+  <circle cx="32" cy="19.5" r="5.5" fill="#ffffff"/>
+  <circle cx="32" cy="19.5" r="2.3" fill="#188c58"/>
+</svg>
