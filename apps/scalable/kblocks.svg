@@ -1,12 +1,28 @@
-<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
- <linearGradient id="a" x2="1" gradientTransform="matrix(0 -43.336 43.336 0 30.5806 45.668)" gradientUnits="userSpaceOnUse">
-  <stop stop-color="#cb3f86" offset="0"/>
-  <stop stop-color="#e94a63" offset="1"/>
- </linearGradient>
- <path d="m39.44 45.668h-12.298c-.538 0-.975-.437-.975-.975v-17.551c0-.538.437-.975.975-.975h17.551c.538 0 .975.437.975.975v12.298c0 3.438-2.79 6.228-6.228 6.228zm0-43.336c3.438 0 6.228 2.79 6.228 6.228v12.298c0 .538-.437.975-.975.975h-17.551c-.538 0-.975-.437-.975-.975v-17.551c0-.538.437-.975.975-.975zm-30.88 0h12.298c.538 0 .975.437.975.975v17.551c0 .538-.437.975-.975.975h-17.551c-.538 0-.975-.437-.975-.975v-12.298c0-3.438 2.79-6.228 6.228-6.228z" fill="url(#a)"/>
- <path d="m2.332 39.44v-12.373c0-.497.403-.9.9-.9h17.701c.497 0 .9.403.9.9v17.701c0 .497-.403.9-.9.9h-12.373c-3.438 0-6.228-2.79-6.228-6.228z" fill="#86b837"/>
- <g fill="#fff" stroke-width="1.0834">
-  <circle cx="35.9174" cy="12.0826" r="4.3336"/>
-  <circle cx="12.0826" cy="35.9174" r="4.3336"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="kbRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff667a"/>
+      <stop offset="100%" stop-color="#cc2440"/>
+    </linearGradient>
+    <linearGradient id="kbBlu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4db4ff"/>
+      <stop offset="100%" stop-color="#1c6fd6"/>
+    </linearGradient>
+    <linearGradient id="kbGrn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ce08a"/>
+      <stop offset="100%" stop-color="#1d9e54"/>
+    </linearGradient>
+    <linearGradient id="kbAmb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd447"/>
+      <stop offset="100%" stop-color="#e08f12"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="24" height="24" rx="5.5" fill="url(#kbRed)"/>
+  <rect x="34" y="6" width="24" height="24" rx="5.5" fill="url(#kbBlu)"/>
+  <rect x="6" y="34" width="24" height="24" rx="5.5" fill="url(#kbGrn)"/>
+  <rect x="34" y="34" width="24" height="24" rx="5.5" fill="url(#kbAmb)"/>
+  <circle cx="18" cy="18" r="4.2" fill="#ffffff" fill-opacity="0.3"/>
+  <circle cx="46" cy="18" r="4.2" fill="#ffffff" fill-opacity="0.3"/>
+  <circle cx="18" cy="46" r="4.2" fill="#ffffff" fill-opacity="0.3"/>
+  <circle cx="46" cy="46" r="4.2" fill="#ffffff" fill-opacity="0.3"/>
 </svg>

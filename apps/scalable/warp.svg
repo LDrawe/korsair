@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="warpBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38b6ff"/>
+      <stop offset="55%" stop-color="#176be0"/>
+      <stop offset="100%" stop-color="#0e3c8c"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#warpBg)"/>
+  <g transform="translate(13.4 14.9) scale(1.55)"><path d="M12.035 2.723h9.253A2.712 2.712 0 0 1 24 5.435v10.529a2.712 2.712 0 0 1-2.712 2.713H8.047Zm-1.681 2.6L6.766 19.677h5.598l-.399 1.6H2.712A2.712 2.712 0 0 1 0 18.565V8.036a2.712 2.712 0 0 1 2.712-2.712Z" fill="#000000" fill-opacity="0.22"/></g>
+  <g transform="translate(13.4 13.4) scale(1.55)"><path d="M12.035 2.723h9.253A2.712 2.712 0 0 1 24 5.435v10.529a2.712 2.712 0 0 1-2.712 2.713H8.047Zm-1.681 2.6L6.766 19.677h5.598l-.399 1.6H2.712A2.712 2.712 0 0 1 0 18.565V8.036a2.712 2.712 0 0 1 2.712-2.712Z" fill="#ffffff"/></g>
+</svg>

@@ -1,16 +1,18 @@
-<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
- <linearGradient id="a" x2="1" gradientTransform="matrix(0 -43.3373 43.3373 0 201.9 45.6687)" gradientUnits="userSpaceOnUse">
-  <stop stop-color="#393939" offset="0"/>
-  <stop stop-color="#616161" offset="1"/>
- </linearGradient>
- <linearGradient id="b" x2="1" gradientTransform="matrix(0 -43.336 43.336 0 27.8426 45.668)" gradientUnits="userSpaceOnUse">
-  <stop stop-color="#b13417" offset="0"/>
-  <stop stop-color="#fe4b21" offset="1"/>
- </linearGradient>
- <path d="m45.668 8.56c0-3.438-2.79-6.228-6.228-6.228h-30.88c-3.438 0-6.228 2.79-6.228 6.228v30.88c0 3.438 2.79 6.228 6.228 6.228h30.88c3.438 0 6.228-2.79 6.228-6.228z" fill="url(#a)"/>
- <path d="m39.44 2.332c3.438 0 6.228 2.79 6.228 6.228v30.88c0 3.438-2.79 6.228-6.228 6.228h-29.24v-43.336z" fill="url(#b)"/>
- <g fill="#fff" fill-rule="nonzero">
-  <path d="m32.588 2.332h6.785v9.143l-3.397-2.398-3.388 2.398z" fill-opacity=".9"/>
-  <path d="m34.015 28.76-.24 6.135h-17.642v-.786l13.275-17.686h-6.55c-1.412 0-2.336.095-2.773.284-.436.175-.793.517-1.07 1.026-.393.728-.618 1.631-.676 2.708h-.874l.131-5.546h16.769v.808l-13.406 17.729h7.292c1.529 0 2.562-.124 3.101-.371.553-.262.997-.713 1.332-1.354.232-.466.429-1.448.589-2.947z" fill-opacity=".84"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="zeCov" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f05a46"/>
+      <stop offset="55%" stop-color="#cc3726"/>
+      <stop offset="100%" stop-color="#942014"/>
+    </linearGradient>
+    <linearGradient id="zeSp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c4452"/>
+      <stop offset="100%" stop-color="#1e222a"/>
+    </linearGradient>
+  </defs>
+  <rect x="9" y="4" width="46" height="56" rx="7" fill="url(#zeCov)"/>
+  <path d="M 16 4 L 20 4 L 20 60 L 16 60 C 12.1 60 9 56.9 9 53 L 9 11 C 9 7.1 12.1 4 16 4 Z" fill="url(#zeSp)"/>
+  <path d="M 41 4 L 47 4 L 47 16 L 44 13.5 L 41 16 Z" fill="#ffd23f"/>
+  <path d="M 27 21 L 47 21 L 47 26.2 L 33.8 41.8 L 47 41.8 L 47 47 L 26.5 47 L 26.5 41.8 L 39.8 26.2 L 27 26.2 Z" fill="#000000" fill-opacity="0.22" transform="translate(0 1.6)"/>
+  <path d="M 27 21 L 47 21 L 47 26.2 L 33.8 41.8 L 47 41.8 L 47 47 L 26.5 47 L 26.5 41.8 L 39.8 26.2 L 27 26.2 Z" fill="#ffffff"/>
 </svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="b3Org" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffb845"/>
+      <stop offset="55%" stop-color="#f0821c"/>
+      <stop offset="100%" stop-color="#c45608"/>
+    </linearGradient>
+    <linearGradient id="b3Wht" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e8eff7"/>
+      <stop offset="100%" stop-color="#c5d2e0"/>
+    </linearGradient>
+    <linearGradient id="b3Blu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4da8ff"/>
+      <stop offset="100%" stop-color="#1e68cc"/>
+    </linearGradient>
+    <linearGradient id="b3Red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6670"/>
+      <stop offset="55%" stop-color="#de2c3d"/>
+      <stop offset="100%" stop-color="#9e1424"/>
+    </linearGradient>
+  </defs>
+  <!-- Left: Orange tapered juice bottle -->
+  <rect x="11.5" y="13" width="6" height="4" rx="1.4" fill="#eef3f8"/>
+  <path d="M 12 17 L 17 17 C 18.5 22 23 25 23 31 L 23 53.5 C 23 56 21 58 18.5 58 L 10.5 58 C 8 58 6 56 6 53.5 L 6 31 C 6 25 10.5 22 12 17 Z" fill="url(#b3Org)"/>
+  <circle cx="14.5" cy="41" r="4.5" fill="#fff2cc" fill-opacity="0.72"/>
+
+  <!-- Right: Compact red canister/flask bottle -->
+  <rect x="46.5" y="18" width="7" height="3.8" rx="1.4" fill="#d0dae6"/>
+  <path d="M 45.5 21.8 L 54.5 21.8 C 56.8 21.8 58 23.6 58 26 L 58 53.5 C 58 56 56 58 53.5 58 L 46.5 58 C 44 58 42 56 42 53.5 L 42 26 C 42 23.6 43.2 21.8 45.5 21.8 Z" fill="url(#b3Red)"/>
+  <rect x="42" y="34" width="16" height="10" fill="#ffffff" fill-opacity="0.22"/>
+
+  <!-- Center: Tall slender white/blue bottle (in front) -->
+  <path d="M 28.5 10 L 35.5 10 L 36.5 18 C 39.5 20.5 41.5 23 41.5 27.5 L 41.5 54.5 C 41.5 57.5 39 60 36 60 L 28 60 C 25 60 22.5 57.5 22.5 54.5 L 22.5 27.5 C 22.5 23 24.5 20.5 27.5 18 Z" fill="#000000" fill-opacity="0.2" transform="translate(0 1.4)"/>
+  <rect x="28" y="5.5" width="8" height="4.8" rx="1.8" fill="url(#b3Blu)"/>
+  <path d="M 28.5 10 L 35.5 10 L 36.5 18 C 39.5 20.5 41.5 23 41.5 27.5 L 41.5 54.5 C 41.5 57.5 39 60 36 60 L 28 60 C 25 60 22.5 57.5 22.5 54.5 L 22.5 27.5 C 22.5 23 24.5 20.5 27.5 18 Z" fill="url(#b3Wht)"/>
+  <rect x="22.5" y="31" width="19" height="12" fill="url(#b3Blu)"/>
+  <rect x="26" y="35.5" width="12" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.85"/>
+</svg>

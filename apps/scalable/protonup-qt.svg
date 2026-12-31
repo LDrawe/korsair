@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="puBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff6b57"/>
+      <stop offset="55%" stop-color="#e03a3e"/>
+      <stop offset="100%" stop-color="#a31c2e"/>
+    </linearGradient>
+  </defs>
+  <path d="M 32 4 L 55 12.5 L 55 31 C 55 45.5 45 55.5 32 60 C 19 55.5 9 45.5 9 31 L 9 12.5 Z" fill="url(#puBg)"/>
+  <path d="M 32 16 L 45 31 L 37.5 31 L 37.5 46 L 26.5 46 L 26.5 31 L 19 31 Z" fill="#000000" fill-opacity="0.24" transform="translate(0 1.6)"/>
+  <path d="M 32 16 L 45 31 L 37.5 31 L 37.5 46 L 26.5 46 L 26.5 31 L 19 31 Z" fill="#ffffff"/>
+</svg>

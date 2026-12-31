@@ -1,18 +1,25 @@
-<svg height="48" width="48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-  <linearGradient id="a" gradientTransform="matrix(1.0638147 0 0 1 9.758108 -.061865)" gradientUnits="userSpaceOnUse" x1="368.96432" x2="368.96432" y1="545.75293" y2="517.39703">
-    <stop offset="0" stop-color="#fc7816" />
-    <stop offset="1" stop-color="#ffac01" />
-  </linearGradient>
-  <g transform="matrix(1.031659 0 0 1.031659 -397.471904 -516.392414)">
-    <rect fill="url(#a)" height="28.0625" opacity=".988" ry="2" transform="matrix(1.36942419 0 0 1.36942419 -141.440306 -204.316785)" width="33.975594" x="384.6958" y="517.73608" />
-    <g fill="#fff">
-      <g transform="matrix(.97078178 0 0 .97078178 102.181235 16.595155)">
-        <path d="m294.90044 506.26511v1 4h1v-4h4v-1z" opacity=".75" />
-        <path d="m294.90044 538.56511h1 4v-1h-4v-4h-1z" opacity=".75" />
-        <path d="m336.2007 538.06511v-1-4h-1v4h-4v1z" opacity=".75" />
-        <path d="m336.3007 506.56472h-1-4v1h4v4h1z" opacity=".75" />
-      </g>
-      <circle cx="408.27432" cy="524.28314" opacity=".77" r="5.400003" />
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="pkBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb238"/>
+      <stop offset="55%" stop-color="#f08716"/>
+      <stop offset="100%" stop-color="#c95d0a"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="9" width="56" height="46" rx="10" fill="url(#pkBg)"/>
+  <g fill="none" stroke="#000000" stroke-opacity="0.2" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 1.4)">
+    <path d="M 12 24 L 12 17 L 19 17"/>
+    <path d="M 45 17 L 52 17 L 52 24"/>
+    <path d="M 12 40 L 12 47 L 19 47"/>
+    <path d="M 45 47 L 52 47 L 52 40"/>
   </g>
+  <g fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 12 24 L 12 17 L 19 17"/>
+    <path d="M 45 17 L 52 17 L 52 24"/>
+    <path d="M 12 40 L 12 47 L 19 47"/>
+    <path d="M 45 47 L 52 47 L 52 40"/>
+  </g>
+  <circle cx="32" cy="33.4" r="8.5" fill="#000000" fill-opacity="0.2"/>
+  <circle cx="32" cy="32" r="8.5" fill="#ffffff"/>
+  <circle cx="32" cy="32" r="4.2" fill="#e63946"/>
 </svg>
