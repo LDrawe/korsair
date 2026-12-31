@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="dvBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b4454"/>
+      <stop offset="100%" stop-color="#191d26"/>
+    </linearGradient>
+    <linearGradient id="dvB" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4db8ff"/><stop offset="100%" stop-color="#1c64d6"/></linearGradient>
+    <linearGradient id="dvG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#52e88a"/><stop offset="100%" stop-color="#1ca357"/></linearGradient>
+    <linearGradient id="dvR" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ff6b7a"/><stop offset="100%" stop-color="#d62442"/></linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="29.5" fill="url(#dvBg)"/>
+  <circle cx="32" cy="32" r="22.5" fill="none" stroke="#6c7a91" stroke-opacity="0.45" stroke-width="2.2"/>
+  <g transform="translate(0 1.2)" fill="#000000" fill-opacity="0.28">
+    <circle cx="32" cy="21" r="8.8"/>
+    <circle cx="22.5" cy="37.5" r="8.8"/>
+    <circle cx="41.5" cy="37.5" r="8.8"/>
+  </g>
+  <circle cx="32" cy="21" r="8.8" fill="url(#dvR)"/>
+  <circle cx="22.5" cy="37.5" r="8.8" fill="url(#dvG)"/>
+  <circle cx="41.5" cy="37.5" r="8.8" fill="url(#dvB)"/>
+  <circle cx="32" cy="32" r="4.2" fill="#1d222c"/>
+</svg>

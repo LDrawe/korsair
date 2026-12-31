@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="pp2Bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ff8a78"/><stop offset="50%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#4e2dc4"/></linearGradient>
+  </defs>
+  <path d="M 32 4 L 55 12 L 55 31 C 55 45.5 45 55.5 32 60 C 19 55.5 9 45.5 9 31 L 9 12 Z" fill="url(#pp2Bg)"/>
+  <circle cx="32" cy="27" r="6.5" fill="#ffffff"/>
+  <path d="M 29 31 L 35 31 L 36.5 44 L 27.5 44 Z" fill="#ffffff"/>
+</svg>
