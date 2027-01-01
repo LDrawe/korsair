@@ -1,19 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
-    <linearGradient id="ctB" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="50%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#ec4899"/>
-    </linearGradient>
-    <linearGradient id="ctH" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#475569"/>
-      <stop offset="100%" stop-color="#1e293b"/>
-    </linearGradient>
+    <linearGradient id="tgAR" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1a68d1"/><stop offset="50%" stop-color="#339ef5"/><stop offset="100%" stop-color="#8cd8ff"/></linearGradient>
+    <linearGradient id="tgAM" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#dfe7f0"/><stop offset="100%" stop-color="#8795a8"/></linearGradient>
+    <linearGradient id="tgAH" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#485366"/><stop offset="100%" stop-color="#1d232e"/></linearGradient>
   </defs>
-  <path d="M 50 18.5 L 55 18.5 L 55 32.5 L 32 32.5 L 32 39.5" fill="none" stroke="#000000" stroke-opacity="0.18" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 50 17 L 55 17 L 55 31 L 32 31 L 32 38" fill="none" stroke="#94a3b8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="10" y="10.6" width="40" height="16" rx="5" fill="#000000" fill-opacity="0.20"/>
-  <rect x="10" y="9" width="40" height="16" rx="5" fill="url(#ctB)"/>
-  <rect x="27" y="39.5" width="10" height="18" rx="4" fill="#000000" fill-opacity="0.20"/>
-  <rect x="27" y="38" width="10" height="18" rx="4" fill="url(#ctH)"/>
+  <path d="M 50 18.5 L 55 18.5 L 55 32.5 L 32 32.5 L 32 39.5" fill="none" stroke="#000" stroke-opacity="0.22" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 50 17 L 55 17 L 55 31 L 32 31 L 32 38" fill="none" stroke="url(#tgAM)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="9" y="10.8" width="42" height="16" rx="5" fill="#000" fill-opacity="0.22"/>
+  <rect x="9" y="9" width="42" height="16" rx="5" fill="url(#tgAR)"/>
+  
+  <rect x="12" y="10.4" width="36" height="2.4" rx="1.2" fill="#fff" fill-opacity="0.32"/>
+  <rect x="27" y="39.5" width="10" height="18.5" rx="4" fill="#000" fill-opacity="0.24"/>
+  <rect x="27" y="38" width="10" height="18.5" rx="4" fill="url(#tgAH)"/>
+  <rect x="29.5" y="41" width="1.8" height="12" rx="0.9" fill="#fff" fill-opacity="0.22"/>
 </svg>

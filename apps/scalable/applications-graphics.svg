@@ -1,18 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
-    <linearGradient id="grB" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#e2e8f0"/>
-    </linearGradient>
+    <linearGradient id="grPlt" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#dfe8f0"/><stop offset="100%" stop-color="#9fb0b8"/></linearGradient>
+    <linearGradient id="grHdl" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#475161"/><stop offset="100%" stop-color="#1f242d"/></linearGradient>
+    <linearGradient id="grFer" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#9aa8ba"/></linearGradient>
+    <linearGradient id="grTip" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#42bdff"/><stop offset="100%" stop-color="#1866cc"/></linearGradient>
+    <linearGradient id="grSh" x1="0.2" y1="0.2" x2="0.95" y2="0.95"><stop offset="0%" stop-color="#000" stop-opacity="0.20"/><stop offset="100%" stop-color="#000" stop-opacity="0"/></linearGradient>
+    <linearGradient id="grS0" gradientUnits="userSpaceOnUse" x1="32.0" y1="15.0" x2="46.7" y2="23.5"><stop offset="0%" stop-color="#ff4d5e"/><stop offset="100%" stop-color="#ff9e2c"/></linearGradient><linearGradient id="grS1" gradientUnits="userSpaceOnUse" x1="46.7" y1="23.5" x2="46.7" y2="40.5"><stop offset="0%" stop-color="#ff9e2c"/><stop offset="100%" stop-color="#ffd43b"/></linearGradient><linearGradient id="grS2" gradientUnits="userSpaceOnUse" x1="46.7" y1="40.5" x2="32.0" y2="49.0"><stop offset="0%" stop-color="#ffd43b"/><stop offset="100%" stop-color="#2cc97e"/></linearGradient><linearGradient id="grS3" gradientUnits="userSpaceOnUse" x1="32.0" y1="49.0" x2="17.3" y2="40.5"><stop offset="0%" stop-color="#2cc97e"/><stop offset="100%" stop-color="#22b8e8"/></linearGradient><linearGradient id="grS4" gradientUnits="userSpaceOnUse" x1="17.3" y1="40.5" x2="17.3" y2="23.5"><stop offset="0%" stop-color="#22b8e8"/><stop offset="100%" stop-color="#5b6eff"/></linearGradient><linearGradient id="grS5" gradientUnits="userSpaceOnUse" x1="17.3" y1="23.5" x2="32.0" y2="15.0"><stop offset="0%" stop-color="#5b6eff"/><stop offset="100%" stop-color="#ff4d5e"/></linearGradient>
   </defs>
-  <g transform="translate(-4.7407,-4.7407) scale(1.148148)">
-  <circle cx="32" cy="32" r="27" fill="url(#grB)"/>
-  <ellipse cx="32" cy="20" rx="6.2" ry="10.2" fill="#ff5e57" opacity="0.9"/>
-  <ellipse cx="32" cy="20" rx="6.2" ry="10.2" fill="#ffa801" opacity="0.9" transform="rotate(60 32 32)"/>
-  <ellipse cx="32" cy="20" rx="6.2" ry="10.2" fill="#0be881" opacity="0.9" transform="rotate(120 32 32)"/>
-  <ellipse cx="32" cy="20" rx="6.2" ry="10.2" fill="#0fbcf9" opacity="0.9" transform="rotate(180 32 32)"/>
-  <ellipse cx="32" cy="20" rx="6.2" ry="10.2" fill="#575fcf" opacity="0.9" transform="rotate(240 32 32)"/>
-  <ellipse cx="32" cy="20" rx="6.2" ry="10.2" fill="#ef5777" opacity="0.9" transform="rotate(300 32 32)"/>
-  <circle cx="32" cy="32" r="4.5" fill="#ffffff"/>
-</g>
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="url(#grPlt)"/>
+  <path d="M 31.79 11.60 A 20.4 20.4 0 0 1 49.77 21.99 L 42.63 26.01 A 12.2 12.2 0 0 0 31.87 19.80 Z" fill="url(#grS0)"/><path d="M 49.56 21.62 A 20.4 20.4 0 0 1 49.56 42.38 L 42.50 38.21 A 12.2 12.2 0 0 0 42.50 25.79 Z" fill="url(#grS1)"/><path d="M 49.77 42.01 A 20.4 20.4 0 0 1 31.79 52.40 L 31.87 44.20 A 12.2 12.2 0 0 0 42.63 37.99 Z" fill="url(#grS2)"/><path d="M 32.21 52.40 A 20.4 20.4 0 0 1 14.23 42.01 L 21.37 37.99 A 12.2 12.2 0 0 0 32.13 44.20 Z" fill="url(#grS3)"/><path d="M 14.44 42.38 A 20.4 20.4 0 0 1 14.44 21.62 L 21.50 25.79 A 12.2 12.2 0 0 0 21.50 38.21 Z" fill="url(#grS4)"/><path d="M 14.23 21.99 A 20.4 20.4 0 0 1 32.21 11.60 L 32.13 19.80 A 12.2 12.2 0 0 0 21.37 26.01 Z" fill="url(#grS5)"/>
+  <g transform="translate(2.5 3) rotate(45 33 33)" opacity="0.22">
+    <rect x="29.8" y="10" width="6.4" height="26" rx="3" fill="#000"/>
+    <path d="M 29.2 40 L 36.8 40 C 36.8 46.5 34.8 51.5 33 53.5 C 31.2 51.5 29.2 46.5 29.2 40 Z" fill="#000"/>
+  </g>
+  <g transform="rotate(45 33 33)">
+    <rect x="29.8" y="10" width="6.4" height="26" rx="3" fill="url(#grHdl)"/>
+    <rect x="29.2" y="34.5" width="7.6" height="5.5" rx="1" fill="url(#grFer)"/>
+    <path d="M 29.2 40 L 36.8 40 C 36.8 46.5 34.8 51.5 33 53.5 C 31.2 51.5 29.2 46.5 29.2 40 Z" fill="url(#grTip)"/>
+  </g>
 </svg>

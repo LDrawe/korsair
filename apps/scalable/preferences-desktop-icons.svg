@@ -1,22 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
-    <linearGradient id="icBg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#38a1f3"/>
-      <stop offset="100%" stop-color="#1c7ed6"/>
-    </linearGradient>
-    <filter id="sh" x="-10%" y="-10%" width="130%" height="130%">
-      <feDropShadow dx="1.2" dy="2" stdDeviation="1.8" flood-color="#000" flood-opacity="0.26"/>
-    </filter>
+    <linearGradient id="icBp" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3c4554"/><stop offset="100%" stop-color="#1e232d"/></linearGradient>
   </defs>
-  <g filter="url(#sh)">
-    <rect x="6" y="10" width="52" height="44" rx="7" fill="url(#icBg)"/>
-    <rect x="13" y="16" width="16" height="14" rx="3.5" fill="#ffffff"/>
-    <circle cx="21" cy="23" r="3.5" fill="#ff6b6b"/>
-    <rect x="35" y="16" width="16" height="14" rx="3.5" fill="#ffffff"/>
-    <polygon points="43,19.2 47,26.2 39,26.2" fill="#2ecc71"/>
-    <rect x="13" y="34" width="16" height="14" rx="3.5" fill="#ffffff"/>
-    <rect x="17.5" y="38" width="7" height="6" rx="1.5" fill="#f59f00"/>
-    <rect x="35" y="34" width="16" height="14" rx="3.5" fill="#ffffff"/>
-    <circle cx="43" cy="41" r="3.8" fill="#845ef7"/>
+  <rect x="4" y="5.5" width="56" height="56" rx="10" fill="#000" fill-opacity="0.25"/>
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="url(#icBp)"/>
+  
+  <g transform="translate(11 11)">
+    <rect x="0" y="2" width="18" height="14.5" rx="3" fill="#2c7ad6"/>
+    <path d="M 0 4.5 C 0 3.1 1.1 2 2.5 2 L 7.5 2 L 9.5 4.2 L 15.5 4.2 C 16.9 4.2 18 5.3 18 6.7 L 18 14.5 C 18 15.9 16.9 17 15.5 17 L 2.5 17 C 1.1 17 0 15.9 0 14.5 Z" fill="#50a8ff"/>
   </g>
+  <g transform="translate(35 11)">
+    <circle cx="9" cy="9" r="8.5" fill="#f0f5fa"/>
+    <circle cx="9" cy="9" r="7.2" fill="#2286e8"/>
+    <polygon points="13.5,4.5 7.5,7.5 10.5,10.5" fill="#f04848"/>
+    <polygon points="4.5,13.5 7.5,7.5 10.5,10.5" fill="#ffffff"/>
+  </g>
+  <g transform="translate(11 35)">
+    <rect x="0.5" y="0.5" width="17" height="17" rx="4" fill="#d8e2ed"/>
+    <path d="M 13.32 8.18 L 15.17 8.37 L 15.17 9.63 L 13.32 9.82 L 12.64 11.47 L 13.81 12.91 L 12.91 13.81 L 11.47 12.64 L 9.82 13.32 L 9.63 15.17 L 8.37 15.17 L 8.18 13.32 L 6.53 12.64 L 5.09 13.81 L 4.19 12.91 L 5.36 11.47 L 4.68 9.82 L 2.83 9.63 L 2.83 8.37 L 4.68 8.18 L 5.36 6.53 L 4.19 5.09 L 5.09 4.19 L 6.53 5.36 L 8.18 4.68 L 8.37 2.83 L 9.63 2.83 L 9.82 4.68 L 11.47 5.36 L 12.91 4.19 L 13.81 5.09 L 12.64 6.53 Z" fill="#303845"/>
+    <circle cx="9" cy="9" r="2.5" fill="#d8e2ed"/>
+  </g>
+  <g transform="translate(35 35)">
+    <rect x="0.5" y="0.5" width="17" height="17" rx="4" fill="#e04646"/>
+    <polygon points="6.5,5 13.5,9 6.5,13" fill="#ffffff"/>
+  </g>
+
 </svg>
